@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**73** solved · 65 problems · 1 labs · 7 math
+**74** solved · 65 problems · 1 labs · 8 math
 
 ![Coverage](./coverage.svg)
 
@@ -93,6 +93,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-11-27 | [solution](math/0007-vector-operations) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-11-27 | [solution](math/0010-matrix-multiplication) |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-11-27 | [solution](math/0002-multivariate-calculus) |
+| [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-11-30 | [solution](math/0032-softmax-and-cross-entropy) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-11-30 | [solution](math/0025-kl-divergence) |
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-11-30 | [solution](math/0026-maximum-likelihood-and-map) |
 
