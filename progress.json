@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:39:54.411Z",
+  "generated_at": "2026-11-30T18:56:22.676Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -979,6 +979,19 @@
       "path": "math/0052-dpo-as-closed-form-kl-constrained-rl",
       "first_solved_at": "2026-11-30T18:39:53.916Z",
       "last_pushed_at": "2026-11-30T18:39:53.916Z"
+    },
+    "lab:24": {
+      "kind": "lab",
+      "id": "24",
+      "title": "Design Your Own Normalization Layer",
+      "difficulty": "easy",
+      "category": "Normalization",
+      "url": "https://www.deep-ml.com/labs/24",
+      "path": "labs/0024-design-your-own-normalization-layer",
+      "first_solved_at": "2026-11-30T18:56:22.195Z",
+      "last_pushed_at": "2026-11-30T18:56:22.195Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
