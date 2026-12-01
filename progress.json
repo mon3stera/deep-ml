@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:20:17.333Z",
+  "generated_at": "2026-12-01T12:38:08.998Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -1044,6 +1044,19 @@
       "last_pushed_at": "2026-12-01T12:20:17.452Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:188": {
+      "kind": "problem",
+      "id": "188",
+      "title": "Gradient Checkpointing",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/188",
+      "path": "problems/0188-gradient-checkpointing",
+      "first_solved_at": "2026-12-01T12:38:08.887Z",
+      "last_pushed_at": "2026-12-01T12:38:08.887Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }

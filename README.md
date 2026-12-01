@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**82** solved · 67 problems · 4 labs · 11 math · 0 intuition
+**83** solved · 68 problems · 4 labs · 11 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-11-23 | [solution](problems/0083-dot-product-calculator) |
 | [Early Stopping with Patience](https://www.deep-ml.com/problems/913) | easy | 2026-11-24 | [solution](problems/0913-early-stopping-with-patience) |
 | [Find Most Frequent Token Pair for BPE](https://www.deep-ml.com/problems/948) | easy | 2026-11-27 | [solution](problems/0948-find-most-frequent-token-pair-for-bpe) |
+| [Gradient Checkpointing](https://www.deep-ml.com/problems/188) | easy | 2026-12-01 | [solution](problems/0188-gradient-checkpointing) |
 | [Gradient Direction and Magnitude](https://www.deep-ml.com/problems/308) | easy | 2026-11-27 | [solution](problems/0308-gradient-direction-and-magnitude) |
 | [Gradient of a Square with Autograd](https://www.deep-ml.com/problems/1222) | easy | 2026-11-23 | [solution](problems/1222-gradient-of-a-square-with-autograd) |
 | [Greedy Autoregressive Text Generation](https://www.deep-ml.com/problems/1070) | easy | 2026-11-30 | [solution](problems/1070-greedy-autoregressive-text-generation) |
