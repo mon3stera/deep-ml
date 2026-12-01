@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 65 problems · 3 labs · 11 math · 0 intuition
+**80** solved · 65 problems · 4 labs · 11 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -85,6 +85,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Design Your Own Activation Function](https://www.deep-ml.com/labs/9) | easy | 2026-11-23 | [solution](labs/0009-design-your-own-activation-function) |
 | [Design Your Own Normalization Layer](https://www.deep-ml.com/labs/24) | easy | 2026-11-30 | [solution](labs/0024-design-your-own-normalization-layer) |
 | [PyTorch: Build a Complete Training Loop](https://www.deep-ml.com/labs/13) | easy | 2026-12-01 | [solution](labs/0013-pytorch-build-a-complete-training-loop) |
+| [Train a Tiny CNN Image Classifier](https://www.deep-ml.com/labs/91c76ab2-7d3a-43a7-98ce-385aab6f1691) | hard | 2026-12-01 | [solution](labs/91c76ab2-7d3a-43a7-98ce-385aab6f1691-train-a-tiny-cnn-image-classifier) |
 
 ## Math
 
