@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:18:47.927Z",
+  "generated_at": "2026-12-01T12:20:17.333Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -1031,6 +1031,19 @@
       "last_pushed_at": "2026-12-01T12:18:47.526Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:911": {
+      "kind": "problem",
+      "id": "911",
+      "title": "Mixed-Precision Forward with `autocast`",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/911",
+      "path": "problems/0911-mixed-precision-forward-with-autocast",
+      "first_solved_at": "2026-12-01T12:20:17.452Z",
+      "last_pushed_at": "2026-12-01T12:20:17.452Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
